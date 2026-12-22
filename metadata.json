@@ -1,0 +1,8 @@
+{
+  "name": "Remix Heartbreak Brawl",
+  "description": "A playful turn-based rom-com battle game where Niharika and Vennela compete to win over Narendra.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
